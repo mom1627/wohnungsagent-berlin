@@ -220,6 +220,19 @@ def phone_formats(raw):
 async def fields(frame):
     return await frame.locator("input,textarea,select").evaluate_all(FIELD_JS)
 
+# Upload controls are usually hidden behind a styled button, so FIELD_JS (which
+# lists visible controls only) misses them. Read every file input instead.
+UPLOAD_JS = """els=>els.map(e=>({id:e.id||'',required:!!e.required||e.getAttribute('aria-required')==='true'||
+ !!e.closest('formly-field')?.querySelector('label.ant-form-item-required')||
+ !!e.closest('.ant-form-item')?.querySelector('label.ant-form-item-required')}))"""
+
+def upload_required(uploads):
+    """Only a mandatory document upload needs manual work; optional ones stay empty."""
+    return any(u["required"] for u in uploads)
+
+async def required_upload(frame):
+    return upload_required(await frame.locator("input[type='file']").evaluate_all(UPLOAD_JS))
+
 async def one(frame,selector):
     control = frame.locator(selector)
     if await control.count() != 1 or not await control.is_visible():
@@ -251,7 +264,7 @@ async def prepare(page,frame,contact,housing):
     current = await fields(frame)
     if await visible_challenge(page): return False,"visible_captcha_requires_manual_action"
     if any(f["required"] and not known_field(f) for f in current): return False,"unknown_required_field"
-    if any(f["type"] == "file" for f in current): return False,"document_upload_requires_manual_action"
+    if await required_upload(frame): return False,"document_upload_requires_manual_action"
     # A required yes/no question is not a requirement to answer yes. Public offer
     # eligibility is checked separately; never claim possession of a certificate.
     if any("immatrikulationsbescheinigung" in f["id"] for f in current) and not housing["enrolled"]:

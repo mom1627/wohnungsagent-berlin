@@ -5,7 +5,7 @@ logging. Probes never fill applicant fields or click a submission button.
 """
 import asyncio
 import re
-from gewobag_adapter import visible_challenge
+from gewobag_adapter import visible_challenge, required_upload as gewobag_required_upload
 from urllib.parse import urlsplit, urlunsplit, unquote
 from provider_registry import provider_for, canonical_offer
 from public_access import check_robots
@@ -162,7 +162,7 @@ async def inspect_provider(page, url, robots_cache):
             result["fields"] = await frame.locator("input,textarea,select").evaluate_all(FIELD_JS)
             if await visible_challenge(page):
                 result["reason"] = "visible_captcha_requires_manual_action"
-            elif await frame.locator("input[type='file']").count():
+            elif await gewobag_required_upload(frame):
                 result["reason"] = "document_upload_requires_manual_action"
             else:
                 result["reason"] = "form_profile_mapping_required"
