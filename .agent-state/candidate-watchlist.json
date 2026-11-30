@@ -1,17 +1,507 @@
 {
-  "updated_at_utc": "2026-11-29T22:46:53.398025+00:00",
+  "updated_at_utc": "2026-11-30T19:15:50.498471+00:00",
   "offers": [
     {
-      "url": "https://www.degewo.de/de/properties/W1100-22215-0034-0102.html",
-      "provider": "degewo",
-      "source_text": "Schöne 1-Zimmer-Wohnung Alle Details Adresse: Gartenfelder Straße 47C, 13599, Spandau Zimmeranzahl: 1,0 Wohnfläche: 30,34 m² Kaltmiete: 302,79 € Nebenkosten: 61,28 € Gesamtmiete: 399,87 € Bezugsfertig ab: 01.01.2027 Eingestellt am: 27.11.2026 WBS: unbekannt Etage: 1 von (insg. 4) Badezimmer: 1 Baujahr: 1960 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Eine Wohnung der",
+      "url": "https://www.gesobau.de/?immo_ref=10-00983-00010-1060-ab7e9f59-f800-4d81-ba4a-2390637a01a3",
+      "provider": "gesobau",
+      "source_text": "Exklusiv für Studis/Azubis - helles Zimmer in einer 2er-WG Alle Details Adresse: Roedernallee 118H, 13437, Reinickendorf Zimmeranzahl: 1,0 Wohnfläche: 22,89 m² Kaltmiete: 380,00 € Nebenkosten: unbekannt € Gesamtmiete: 430,36 € Bezugsfertig ab: 16.12.2026 Eingestellt am: 30.11.2026 WBS: erforderlich Etage: 1 von (insg. 4) Badezimmer: 1 Baujahr: 2026 Heizung: ZentralheizungGasheizung Hauptenergieträger: Gas Energieverbrauchskennwert: 25,40 kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Keller Eine Wohnung der",
       "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gesobau.de/?immo_ref=10-00983-00010-1059-4f4129e3-463e-44d3-93be-214dfd697e3f",
+      "provider": "gesobau",
+      "source_text": "Wohnplatz für Studis/Azubis - gemütliches Zimmer in 2er-WG zu vermieten Alle Details Adresse: Roedernallee 118H, 13437, Reinickendorf Zimmeranzahl: 1,0 Wohnfläche: 21,99 m² Kaltmiete: 380,00 € Nebenkosten: unbekannt € Gesamtmiete: 428,38 € Bezugsfertig ab: 16.12.2026 Eingestellt am: 30.11.2026 WBS: erforderlich Etage: 1 von (insg. 4) Badezimmer: 1 Baujahr: 2026 Heizung: ZentralheizungGasheizung Hauptenergieträger: Gas Energieverbrauchskennwert: 25,40 kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.degewo.de/de/properties/W1100-02531-0058-0302.html",
+      "provider": "degewo",
+      "source_text": "Gemütliche 1-Zimmer-Wohnung - nur mit WBS Alle Details Adresse: Clara-Müller-Jahnke-Straße 23, 12589, Treptow-Köpenick Zimmeranzahl: 1,0 Wohnfläche: 42,39 m² Kaltmiete: 284,02 € Nebenkosten: 83,50 € Gesamtmiete: 465,86 € Bezugsfertig ab: 30.11.2026 Eingestellt am: 30.11.2026 WBS: erforderlich Etage: 3 von (insg. 3) Badezimmer: 1 Baujahr: 2024 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://stadtundland.de/wohnungssuche/1001%2F0024%2F00020",
+      "provider": "stadtundland",
+      "source_text": "Kleines Zuhause mit Wohlfühlcharakter Alle Details Adresse: Bayernring 19F, 12101, Tempelhof-Schöneberg Zimmeranzahl: 1,0 Wohnfläche: 30,46 m² Kaltmiete: 318,31 € Nebenkosten: 72,00 € Gesamtmiete: 416,31 € Bezugsfertig ab: 30.11.2026 Eingestellt am: 30.11.2026 WBS: erforderlich Etage: 1 von (insg. 5) Badezimmer: unbekannt Baujahr: 1932 Heizung: ZentralheizungGasheizung Hauptenergieträger: unbekannt Energieverbrauchskennwert: 88,90 kWh/(a m²) Energieausweis: Verbrauchsausweis Badewanne Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://stadtundland.de/wohnungssuche/1001%2F0024%2F00083",
+      "provider": "stadtundland",
+      "source_text": "Ideal für Singles: 1-Zimmer-Wohnung in Berlin-Tempelhof Alle Details Adresse: Bayernring 19B, 12101, Tempelhof-Schöneberg Zimmeranzahl: 1,0 Wohnfläche: 36,30 m² Kaltmiete: 406,20 € Nebenkosten: 86,00 € Gesamtmiete: 523,20 € Bezugsfertig ab: 30.11.2026 Eingestellt am: 30.11.2026 WBS: erforderlich Etage: 3 von (insg. 5) Badezimmer: unbekannt Baujahr: 1932 Heizung: ZentralheizungGasheizung Hauptenergieträger: unbekannt Energieverbrauchskennwert: 88,90 kWh/(a m²) Energieausweis: Verbrauchsausweis Balkon / Loggia / Terrasse Badewanne Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://stadtundland.de/wohnungssuche/1001%2F0024%2F00223",
+      "provider": "stadtundland",
+      "source_text": "1-Zimmer-Wohnung mit gemütlichem Wohnambiente und modernem Badezimmer in Weiß-Anthrazit-Optik Alle Details Adresse: Höhndorfstraße 11, 12101, Tempelhof-Schöneberg Zimmeranzahl: 1,0 Wohnfläche: 32,33 m² Kaltmiete: 349,81 € Nebenkosten: 77,00 € Gesamtmiete: 453,81 € Bezugsfertig ab: 30.11.2026 Eingestellt am: 30.11.2026 WBS: nicht erforderlich Etage: 3 von (insg. 5) Badezimmer: unbekannt Baujahr: 1932 Heizung: ZentralheizungGasheizung Hauptenergieträger: unbekannt Energieverbrauchskennwert: 94,50 kWh/(a m²) Energieausweis: Verbrauchsausweis Badewanne Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://stadtundland.de/wohnungssuche/1001%2F0024%2F00254",
+      "provider": "stadtundland",
+      "source_text": "Geräumige 1-Zimmer-Wohnung mit Balkon Alle Details Adresse: Höhndorfstraße 15, 12101, Tempelhof-Schöneberg Zimmeranzahl: 1,0 Wohnfläche: 36,49 m² Kaltmiete: 408,32 € Nebenkosten: 86,00 € Gesamtmiete: 525,32 € Bezugsfertig ab: 30.11.2026 Eingestellt am: 30.11.2026 WBS: nicht erforderlich Etage: 1 von (insg. 5) Badezimmer: unbekannt Baujahr: 1932 Heizung: ZentralheizungGasheizung Hauptenergieträger: unbekannt Energieverbrauchskennwert: 94,50 kWh/(a m²) Energieausweis: Verbrauchsausweis Balkon / Loggia / Terrasse Badewanne Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://stadtundland.de/wohnungssuche/1001%2F0024%2F00177",
+      "provider": "stadtundland",
+      "source_text": "Gemütliche 1-Zimmer-Wohnung mit Balkon Alle Details Adresse: Höhndorfstraße 5, 12101, Tempelhof-Schöneberg Zimmeranzahl: 1,0 Wohnfläche: 35,11 m² Kaltmiete: 392,88 € Nebenkosten: 83,00 € Gesamtmiete: 505,88 € Bezugsfertig ab: 30.11.2026 Eingestellt am: 30.11.2026 WBS: nicht erforderlich Etage: 3 von (insg. 5) Badezimmer: unbekannt Baujahr: 1932 Heizung: ZentralheizungGasheizung Hauptenergieträger: unbekannt Energieverbrauchskennwert: 94,50 kWh/(a m²) Energieausweis: Verbrauchsausweis Balkon / Loggia / Terrasse Badewanne Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://stadtundland.de/wohnungssuche/1001%2F0023%2F00258",
+      "provider": "stadtundland",
+      "source_text": "Gemütliche 1-Zimmer-Wohnung mit Balkon Alle Details Adresse: Bayernring 18D, 12101, Tempelhof-Schöneberg Zimmeranzahl: 1,0 Wohnfläche: 35,86 m² Kaltmiete: 414,54 € Nebenkosten: 83,00 € Gesamtmiete: 530,54 € Bezugsfertig ab: 30.11.2026 Eingestellt am: 30.11.2026 WBS: erforderlich Etage: 1 von (insg. 5) Badezimmer: unbekannt Baujahr: 1932 Heizung: ZentralheizungGasheizung Hauptenergieträger: unbekannt Energieverbrauchskennwert: 148,30 kWh/(a m²) Energieausweis: Verbrauchsausweis Balkon / Loggia / Terrasse Badewanne Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://stadtundland.de/wohnungssuche/1001%2F0029%2F00092",
+      "provider": "stadtundland",
+      "source_text": "Gemütliche 1-Zimmer-Wohnung mit Balkon Alle Details Adresse: Loewenhardtdamm 34, 12101, Tempelhof-Schöneberg Zimmeranzahl: 1,0 Wohnfläche: 34,81 m² Kaltmiete: 326,87 € Nebenkosten: 94,00 € Gesamtmiete: 460,87 € Bezugsfertig ab: 30.11.2026 Eingestellt am: 30.11.2026 WBS: nicht erforderlich Etage: 7 von (insg. 8) Badezimmer: unbekannt Baujahr: 1962 Heizung: ZentralheizungGasheizung Hauptenergieträger: unbekannt Energieverbrauchskennwert: 110,00 kWh/(a m²) Energieausweis: Verbrauchsausweis Balkon / Loggia / Terrasse Badewanne Aufzug Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://stadtundland.de/wohnungssuche/1001%2F0024%2F00257",
+      "provider": "stadtundland",
+      "source_text": "Geräumige 1-Zimmer-Wohnung mit Balkon Alle Details Adresse: Höhndorfstraße 15, 12101, Tempelhof-Schöneberg Zimmeranzahl: 1,0 Wohnfläche: 36,49 m² Kaltmiete: 408,32 € Nebenkosten: 86,00 € Gesamtmiete: 525,32 € Bezugsfertig ab: 30.11.2026 Eingestellt am: 30.11.2026 WBS: nicht erforderlich Etage: 4 von (insg. 5) Badezimmer: unbekannt Baujahr: 1932 Heizung: ZentralheizungGasheizung Hauptenergieträger: unbekannt Energieverbrauchskennwert: 94,50 kWh/(a m²) Energieausweis: Verbrauchsausweis Balkon / Loggia / Terrasse Badewanne Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://stadtundland.de/wohnungssuche/1001%2F0023%2F00286",
+      "provider": "stadtundland",
+      "source_text": "Charmante 1-Zimmer-Wohnung mit Balkon am Bayernring Alle Details Adresse: Bayernring 18B, 12101, Tempelhof-Schöneberg Zimmeranzahl: 1,0 Wohnfläche: 35,05 m² Kaltmiete: 273,40 € Nebenkosten: 84,00 € Gesamtmiete: 498,40 € Bezugsfertig ab: 30.11.2026 Eingestellt am: 30.11.2026 WBS: erforderlich Etage: 1 von (insg. 5) Badezimmer: unbekannt Baujahr: 1932 Heizung: ZentralheizungGasheizung Hauptenergieträger: unbekannt Energieverbrauchskennwert: 148,30 kWh/(a m²) Energieausweis: Verbrauchsausweis Balkon / Loggia / Terrasse Dusche Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
     },
     {
       "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20778-1.html?t=ibw",
       "provider": "howoge",
       "source_text": "2-Zimmer-Wohnung (amtlicher WBS100/140 erforderlich) Alle Details Adresse: Genslerstraße 16, 13055, Lichtenberg Zimmeranzahl: 2,0 Wohnfläche: 48,00 m² Kaltmiete: 340,80 € Nebenkosten: 100,67 € Gesamtmiete: 536,53 € Bezugsfertig ab: 27.11.2026 Eingestellt am: 27.11.2026 WBS: erforderlich Etage: 1 von (insg. 6) Badezimmer: 1 Baujahr: 2019 Heizung: Zentralheizung Hauptenergieträger: Fernwärme Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Barrierefrei Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6027-32595-0101-0009-VMS",
+      "provider": "gewobag",
+      "source_text": "Charmante Wohnung für Azubis und Studierende/ WBS 160 / 180 oder 220 % erforderlich Alle Details Adresse: Hofheimer Straße 10, 13055, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 27,20 m² Kaltmiete: 312,80 € Nebenkosten: 68,00 € Gesamtmiete: 448,80 € Bezugsfertig ab: 18.11.2026 Eingestellt am: 27.11.2026 WBS: erforderlich Etage: 1 von (insg. 8) Badezimmer: 1 Baujahr: 2026 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Aufzug Barrierefrei Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6027-32595-0101-0001-VMS",
+      "provider": "gewobag",
+      "source_text": "Gemütliche Wohnung für Studierende und Azubis / WBS erforderlich (160, 180 oder 220%) Alle Details Adresse: Hofheimer Straße 10, 13055, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 23,72 m² Kaltmiete: 272,78 € Nebenkosten: 59,30 € Gesamtmiete: 391,38 € Bezugsfertig ab: 18.11.2026 Eingestellt am: 27.11.2026 WBS: erforderlich Etage: 1 von (insg. 8) Badezimmer: 1 Baujahr: 2026 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Aufzug Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.degewo.de/de/properties/W1100-41908-0095-0103.html",
+      "provider": "degewo",
+      "source_text": "*Neubau in Altglienicke – modernes Wohnen im Grünen mit WBS 140 mit besonderem Wohnbedarf* Alle Details Adresse: Kleeblattstraße 10, 12524, Treptow-Köpenick Zimmeranzahl: 1,0 Wohnfläche: 43,59 m² Kaltmiete: 305,13 € Nebenkosten: 91,97 € Gesamtmiete: 473,82 € Bezugsfertig ab: 01.01.2027 Eingestellt am: 26.11.2026 WBS: erforderlich Etage: 1 von (insg. 3) Badezimmer: 1 Baujahr: 2027 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20551-90.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "1-Zimmer-Wohnung mit Balkon Alle Details Adresse: Sewanstraße 256C, 10319, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 35,00 m² Kaltmiete: 245,00 € Nebenkosten: 70,00 € Gesamtmiete: 367,50 € Bezugsfertig ab: 25.11.2026 Eingestellt am: 25.11.2026 WBS: erforderlich Etage: 3 von (insg. 7) Badezimmer: 1 Baujahr: 2026 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Photovoltaik Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20551-81.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "1-Zimmer-Wohnung mit Balkon Alle Details Adresse: Sewanstraße 256C, 10319, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 34,00 m² Kaltmiete: 238,00 € Nebenkosten: 68,00 € Gesamtmiete: 357,00 € Bezugsfertig ab: 25.11.2026 Eingestellt am: 25.11.2026 WBS: erforderlich Etage: 1 von (insg. 7) Badezimmer: 1 Baujahr: 2026 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Photovoltaik Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20551-33.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "1-Zimmer-Wohnung mit Balkon Alle Details Adresse: Sewanstraße 256A, 10319, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 35,00 m² Kaltmiete: 245,00 € Nebenkosten: 70,00 € Gesamtmiete: 367,50 € Bezugsfertig ab: 25.11.2026 Eingestellt am: 25.11.2026 WBS: erforderlich Etage: 6 von (insg. 8) Badezimmer: 1 Baujahr: 2026 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Photovoltaik Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gesobau.de/?immo_ref=10-00983-00005-1038-05425ec3-4742-4297-be09-5349d02ab4a2",
+      "provider": "gesobau",
+      "source_text": "Exklusiv für Studis/Azubis - gemütliches Zimmer in 2er-WG zu vermieten Alle Details Adresse: Roedernallee 118C, 13437, Reinickendorf Zimmeranzahl: 1,0 Wohnfläche: 26,81 m² Kaltmiete: 380,00 € Nebenkosten: unbekannt € Gesamtmiete: 436,48 € Bezugsfertig ab: 16.12.2026 Eingestellt am: 25.11.2026 WBS: erforderlich Etage: 1 von (insg. 4) Badezimmer: 1 Baujahr: 2026 Heizung: ZentralheizungGasheizung Hauptenergieträger: Gas Energieverbrauchskennwert: 25,40 kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gesobau.de/?immo_ref=10-00922-00001-0197-7293adf2-7f7d-41ac-927a-3bd719442542",
+      "provider": "gesobau",
+      "source_text": "Wohnen für Menschen ab 50 Jahren mit WBS Berechtigung 100-220 Alle Details Adresse: Senftenberger Ring 12, 13439, Reinickendorf Zimmeranzahl: 1,0 Wohnfläche: 32,40 m² Kaltmiete: 334,04 € Nebenkosten: 74,00 € Gesamtmiete: 456,64 € Bezugsfertig ab: 16.12.2026 Eingestellt am: 24.11.2026 WBS: erforderlich Etage: 13 von (insg. 13) Badezimmer: 1 Baujahr: 1970 Heizung: Fernwärme Hauptenergieträger: Fernwärme Energieverbrauchskennwert: 79,10 kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Badewanne Aufzug Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gesobau.de/?immo_ref=10-03247-00023-1448-6b3cba6b-392e-4a9b-92e3-ec5f06fbb727",
+      "provider": "gesobau",
+      "source_text": "Nur für Studierende: WG-Zimmer auf dem GESOcampus Alle Details Adresse: Kastanienallee 51, 12627, Marzahn-Hellersdorf Zimmeranzahl: 1,0 Wohnfläche: 25,04 m² Kaltmiete: 327,37 € Nebenkosten: 115,39 € Gesamtmiete: 480,00 € Bezugsfertig ab: 24.11.2026 Eingestellt am: 24.11.2026 WBS: nicht erforderlich Etage: 2 von (insg. 5) Badezimmer: 1 Baujahr: 2023 Heizung: FußbodenheizungFernwärme Hauptenergieträger: Fernwärme Energieverbrauchskennwert: 54,00 kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gesobau.de/?immo_ref=10-03247-00023-1457-b5e9b0c4-3a98-4e1e-b892-1511c749df2d",
+      "provider": "gesobau",
+      "source_text": "Nur für Studierende: WG-Zimmer auf dem GESOcampus Alle Details Adresse: Kastanienallee 51, 12627, Marzahn-Hellersdorf Zimmeranzahl: 1,0 Wohnfläche: 24,98 m² Kaltmiete: 327,55 € Nebenkosten: 115,30 € Gesamtmiete: 480,00 € Bezugsfertig ab: 24.11.2026 Eingestellt am: 24.11.2026 WBS: nicht erforderlich Etage: 2 von (insg. 5) Badezimmer: 1 Baujahr: 2023 Heizung: FußbodenheizungFernwärme Hauptenergieträger: Fernwärme Energieverbrauchskennwert: 54,00 kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gesobau.de/?immo_ref=10-00920-00001-1605-a05d1369-f056-49f8-9ac2-e899d7cd00b4",
+      "provider": "gesobau",
+      "source_text": "Exklusives Wohnen - Komfort für Menschen ab 60 Jahren Alle Details Adresse: Wilhelmsruher Damm 148, 13439, Reinickendorf Zimmeranzahl: 1,0 Wohnfläche: 34,08 m² Kaltmiete: 408,96 € Nebenkosten: 85,19 € Gesamtmiete: 527,51 € Bezugsfertig ab: 16.01.2027 Eingestellt am: 17.11.2026 WBS: nicht erforderlich Etage: 6 von (insg. 8) Badezimmer: 1 Baujahr: 1974 Heizung: Fernwärme Hauptenergieträger: Fernwärme Energieverbrauchskennwert: 69,70 kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Barrierefrei Keller Seniorenwohnung Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-27668-9989.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "2-Zimmer-Wohnung mit WBS bis 140 Alle Details Adresse: Mahlower Straße 44, 12557, Treptow-Köpenick Zimmeranzahl: 2,0 Wohnfläche: 50,00 m² Kaltmiete: 350,00 € Nebenkosten: 100,00 € Gesamtmiete: 525,00 € Bezugsfertig ab: 16.01.2027 Eingestellt am: 12.11.2026 WBS: erforderlich Etage: 2 von (insg. 7) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Fernwärme Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Barrierefrei Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-27668-9982.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "1-Zimmer-Wohnung mit WBS bis 140 mit besonderem Wohnbedarf Alle Details Adresse: Mahlower Straße 44, 12557, Treptow-Köpenick Zimmeranzahl: 1,0 Wohnfläche: 35,00 m² Kaltmiete: 245,00 € Nebenkosten: 70,00 € Gesamtmiete: 367,50 € Bezugsfertig ab: 16.01.2027 Eingestellt am: 12.11.2026 WBS: erforderlich Etage: 1 von (insg. 7) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Fernwärme Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-27668-9981.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "2-Zimmer-Wohnung mit WBS bis 140 mit besonderem Wohnbedarf Alle Details Adresse: Mahlower Straße 44, 12557, Treptow-Köpenick Zimmeranzahl: 2,0 Wohnfläche: 50,00 m² Kaltmiete: 350,00 € Nebenkosten: 100,00 € Gesamtmiete: 525,00 € Bezugsfertig ab: 16.01.2027 Eingestellt am: 12.11.2026 WBS: erforderlich Etage: 2 von (insg. 7) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Fernwärme Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Barrierefrei Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14538-9999.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "1- Zimmer- Wohnung (140 WBS) Alle Details Adresse: Rosenfelder Ring 88, 10315, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 41,00 m² Kaltmiete: 287,00 € Nebenkosten: 82,00 € Gesamtmiete: 430,50 € Bezugsfertig ab: 16.02.2027 Eingestellt am: 11.11.2026 WBS: erforderlich Etage: 1 von (insg. 8) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Barrierefrei Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14538-9995.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "2- Zimmer- Wohnung (140 WBS) Alle Details Adresse: Rosenfelder Ring 88, 10315, Lichtenberg Zimmeranzahl: 2,0 Wohnfläche: 49,00 m² Kaltmiete: 343,00 € Nebenkosten: 98,00 € Gesamtmiete: 514,50 € Bezugsfertig ab: 16.02.2027 Eingestellt am: 11.11.2026 WBS: erforderlich Etage: 2 von (insg. 8) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Barrierefrei Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14538-89.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "1-Zimmer-Wohnung (180 WBS) Alle Details Adresse: Rosenfelder Ring 86, 10315, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 31,00 m² Kaltmiete: 294,50 € Nebenkosten: 62,00 € Gesamtmiete: 403,00 € Bezugsfertig ab: 16.02.2027 Eingestellt am: 11.11.2026 WBS: erforderlich Etage: 1 von (insg. 8) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14538-156.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "1-Zimmer-Wohnung (180 WBS) Alle Details Adresse: Rosenfelder Ring 86, 10315, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 32,00 m² Kaltmiete: 304,00 € Nebenkosten: 64,00 € Gesamtmiete: 416,00 € Bezugsfertig ab: 16.02.2027 Eingestellt am: 11.11.2026 WBS: erforderlich Etage: 7 von (insg. 8) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14538-112.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "1-Zimmer-Wohnung (220 WBS) Alle Details Adresse: Rosenfelder Ring 86, 10315, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 32,00 m² Kaltmiete: 368,00 € Nebenkosten: 64,00 € Gesamtmiete: 480,00 € Bezugsfertig ab: 16.02.2027 Eingestellt am: 11.11.2026 WBS: erforderlich Etage: 3 von (insg. 8) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-10506-162.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "Neue Wohnung mit WBS 100-140 mit besonderen Wohnbedarf! Alle Details Adresse: Genslerstraße 40, 13055, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 36,00 m² Kaltmiete: 241,20 € Nebenkosten: 72,00 € Gesamtmiete: 367,20 € Bezugsfertig ab: 06.11.2026 Eingestellt am: 06.11.2026 WBS: erforderlich Etage: 4 von (insg. 3) Badezimmer: 1 Baujahr: 1940 Heizung: Zentralheizung Hauptenergieträger: Fernwärme Energieverbrauchskennwert: 111,70 kWh/(a m²) Energieausweis: Verbrauchsausweis Balkon / Loggia / Terrasse Dusche Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://stadtundland.de/wohnungssuche/1001%2F5145%2F00033",
+      "provider": "stadtundland",
+      "source_text": "1 Zimmer, ab sofort! Alle Details Adresse: Kaiser-Wilhelm-Straße 113D, 12247, Steglitz-Zehlendorf Zimmeranzahl: 1,0 Wohnfläche: 28,93 m² Kaltmiete: 297,86 € Nebenkosten: 71,00 € Gesamtmiete: 403,86 € Bezugsfertig ab: 28.11.2026 Eingestellt am: 04.11.2026 WBS: nicht erforderlich Etage: 2 von (insg. 3) Badezimmer: unbekannt Baujahr: 1955 Heizung: ZentralheizungÖlheizungGasheizung Hauptenergieträger: unbekannt Energieverbrauchskennwert: 216,30 kWh/(a m²) Energieausweis: Verbrauchsausweis Balkon / Loggia / Terrasse Dusche Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14559-465.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "*** WBS 100 mit bes. Wohnbedarf erfolgreich - 2 Zimmer mit Balkon und Keller sucht Sie *** Alle Details Adresse: Mohnweg 13, 12524, Treptow-Köpenick Zimmeranzahl: 2,0 Wohnfläche: 51,00 m² Kaltmiete: 366,90 € Nebenkosten: 102,00 € Gesamtmiete: 545,40 € Bezugsfertig ab: 03.11.2026 Eingestellt am: 03.11.2026 WBS: erforderlich Etage: 3 von (insg. 4) Badezimmer: 1 Baujahr: 2025 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Fernwärme Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.degewo.de/de/properties/W1300-41906-0012-0120.html",
+      "provider": "degewo",
+      "source_text": "Am Bahndamm 31 – Modern wohnen für Studierende und Auszubildende mit WBS Alle Details Adresse: Am Bahndamm 31, 12555, Treptow-Köpenick Zimmeranzahl: 1,0 Wohnfläche: 36,38 m² Kaltmiete: 254,66 € Nebenkosten: 80,40 € Gesamtmiete: 400,18 € Bezugsfertig ab: 15.12.2026 Eingestellt am: 02.11.2026 WBS: erforderlich Etage: 1 von (insg. 5) Badezimmer: 1 Baujahr: 2026 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Barrierefrei Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14576-647.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "Möbliertes Apartment für Studenten, Azubis oder Berufseinsteiger! Alle Details Adresse: Karl-Ziegler-Straße 7, 12489, Treptow-Köpenick Zimmeranzahl: 1,0 Wohnfläche: 24,00 m² Kaltmiete: 370,00 € Nebenkosten: 150,00 € Gesamtmiete: 520,00 € Bezugsfertig ab: 01.11.2026 Eingestellt am: 29.10.2026 WBS: nicht erforderlich Etage: 3 von (insg. 5) Badezimmer: 1 Baujahr: 2022 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Fernwärme Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14576-507.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "Möbliertes Apartment für Studenten, Azubis oder Berufseinsteiger! Alle Details Adresse: Karl-Ziegler-Straße 5, 12489, Treptow-Köpenick Zimmeranzahl: 1,0 Wohnfläche: 24,00 m² Kaltmiete: 370,00 € Nebenkosten: 150,00 € Gesamtmiete: 520,00 € Bezugsfertig ab: 01.11.2026 Eingestellt am: 29.10.2026 WBS: nicht erforderlich Etage: 1 von (insg. 5) Badezimmer: 1 Baujahr: 2022 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Fernwärme Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14576-457.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "Möbliertes Apartment für Studenten, Azubis oder Berufseinsteiger! Alle Details Adresse: Karl-Ziegler-Straße 3, 12489, Treptow-Köpenick Zimmeranzahl: 1,0 Wohnfläche: 24,00 m² Kaltmiete: 370,00 € Nebenkosten: 150,00 € Gesamtmiete: 520,00 € Bezugsfertig ab: 01.11.2026 Eingestellt am: 29.10.2026 WBS: nicht erforderlich Etage: 3 von (insg. 5) Badezimmer: 1 Baujahr: 2022 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Fernwärme Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20551-48.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "1-Zimmer-Wohnung mit Balkon in Friedrichsfelde Alle Details Adresse: Sewanstraße 256B, 10319, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 35,00 m² Kaltmiete: 245,00 € Nebenkosten: 70,00 € Gesamtmiete: 367,50 € Bezugsfertig ab: 27.10.2026 Eingestellt am: 27.10.2026 WBS: erforderlich Etage: 1 von (insg. 6) Badezimmer: 1 Baujahr: 2026 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Photovoltaik Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gesobau.de/?immo_ref=10-00913-00001-0317-20d3bd65-2998-4e98-aea7-d48cde39f60d",
+      "provider": "gesobau",
+      "source_text": "Für Menschen ab 50 - Barrierefreies Wohnen mit WBS-Berechtigung Alle Details Adresse: Eichhorster Weg 44, 13435, Reinickendorf Zimmeranzahl: 1,0 Wohnfläche: 30,65 m² Kaltmiete: 372,70 € Nebenkosten: 69,63 € Gesamtmiete: 488,31 € Bezugsfertig ab: 21.10.2026 Eingestellt am: 27.10.2026 WBS: erforderlich Etage: 3 von (insg. 8) Badezimmer: 1 Baujahr: 1969 Heizung: Fernwärme Hauptenergieträger: Fernwärme Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Verbrauchsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.degewo.de/de/properties/W1300-41906-0023-0210.html",
+      "provider": "degewo",
+      "source_text": "Neues Wohnglück für Studierende/Auszubildende - Neubau mit WBS mit besonderem Wohnbedarf Alle Details Adresse: Am Bahndamm 31, 12555, Treptow-Köpenick Zimmeranzahl: 1,0 Wohnfläche: 35,58 m² Kaltmiete: 249,06 € Nebenkosten: 78,63 € Gesamtmiete: 391,38 € Bezugsfertig ab: 15.12.2026 Eingestellt am: 14.10.2026 WBS: erforderlich Etage: 2 von (insg. 5) Badezimmer: 1 Baujahr: 2026 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Barrierefrei Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-27697-9999.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "1-Zimmer-Wohnung in Berlin Alle Details Adresse: Schkeuditzer Straße 3C, 12627, Marzahn-Hellersdorf Zimmeranzahl: 1,0 Wohnfläche: 29,00 m² Kaltmiete: 397,30 € Nebenkosten: 58,00 € Gesamtmiete: 498,80 € Bezugsfertig ab: 16.11.2026 Eingestellt am: 06.10.2026 WBS: nicht erforderlich Etage: 1 von (insg. 7) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-27697-9994.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "1-Zimmer-Wohnung mit WBS 180-220 Alle Details Adresse: Schkeuditzer Straße 3C, 12627, Marzahn-Hellersdorf Zimmeranzahl: 1,0 Wohnfläche: 29,00 m² Kaltmiete: 333,50 € Nebenkosten: 58,00 € Gesamtmiete: 435,00 € Bezugsfertig ab: 10.11.2026 Eingestellt am: 06.10.2026 WBS: erforderlich Etage: 1 von (insg. 7) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Garten Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-27697-9993.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "1-Zimmer-Wohnung mit WBS bis 140 mit besonderem Wohnbedarf Alle Details Adresse: Schkeuditzer Straße 3A, 12627, Marzahn-Hellersdorf Zimmeranzahl: 1,0 Wohnfläche: 22,00 m² Kaltmiete: 154,00 € Nebenkosten: 44,00 € Gesamtmiete: 231,00 € Bezugsfertig ab: 16.11.2026 Eingestellt am: 06.10.2026 WBS: erforderlich Etage: 1 von (insg. 7) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Barrierefrei Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20551-43.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "1-Zimmer-Wohnung Alle Details Adresse: Sewanstraße 256A, 10319, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 35,00 m² Kaltmiete: 245,00 € Nebenkosten: 70,00 € Gesamtmiete: 367,50 € Bezugsfertig ab: 17.09.2026 Eingestellt am: 17.09.2026 WBS: erforderlich Etage: 8 von (insg. 8) Badezimmer: 1 Baujahr: 2026 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Photovoltaik Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-26484-9995.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "Ihr neues zu Hause mit WBS (100 bis 140) Alle Details Adresse: Köpenicker Allee 131, 10318, Lichtenberg Zimmeranzahl: 2,0 Wohnfläche: 41,00 m² Kaltmiete: 287,00 € Nebenkosten: 82,00 € Gesamtmiete: 430,50 € Bezugsfertig ab: 16.10.2026 Eingestellt am: 06.08.2026 WBS: erforderlich Etage: 2 von (insg. 5) Badezimmer: 1 Baujahr: 2026 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Fernwärme Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Barrierefrei Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-26484-9994.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "Ihr neues zu Hause mit WBS (100 bis 140) Alle Details Adresse: Köpenicker Allee 131, 10318, Lichtenberg Zimmeranzahl: 2,0 Wohnfläche: 41,00 m² Kaltmiete: 287,00 € Nebenkosten: 82,00 € Gesamtmiete: 430,50 € Bezugsfertig ab: 16.10.2026 Eingestellt am: 06.08.2026 WBS: erforderlich Etage: 2 von (insg. 5) Badezimmer: 1 Baujahr: 2026 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Fernwärme Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Barrierefrei Keller Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01036-1401-0557",
+      "provider": "gewobag",
+      "source_text": "Wohn Aktiv! Gemütliche Seniorenwohnung ab 55 Jahren an der Waterkant / WBS erforderlich Alle Details Adresse: Daumstraße 52A, 13599, Spandau Zimmeranzahl: 1,0 Wohnfläche: 27,65 m² Kaltmiete: 362,98 € Nebenkosten: 81,57 € Gesamtmiete: 501,23 € Bezugsfertig ab: 01.11.2026 Eingestellt am: 04.08.2026 WBS: erforderlich Etage: 1 von (insg. 5) Badezimmer: 1 Baujahr: 2026 Heizung: Zentralheizung Hauptenergieträger: unbekannt Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Aufzug Barrierefrei Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14539-174.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "Wohnung in Berlin Alle Details Adresse: Marius-Carpentier-Straße 16, 13587, Spandau Zimmeranzahl: 2,0 Wohnfläche: 50,00 m² Kaltmiete: 350,00 € Nebenkosten: 100,00 € Gesamtmiete: 550,00 € Bezugsfertig ab: 10.07.2026 Eingestellt am: 10.07.2026 WBS: erforderlich Etage: 6 von (insg. 6) Badezimmer: 1 Baujahr: 2026 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.berlinovo.de/de/wohnung-id/1814-2601-560",
+      "provider": "berlinovo",
+      "source_text": "Praktische Single-Wohnung am Stadtrand! Alle Details Adresse: Alte Hellersdorfer Straße 127, 12629, Marzahn-Hellersdorf Zimmeranzahl: 1,0 Wohnfläche: 32,60 m² Kaltmiete: 342,34 € Nebenkosten: 97,00 € Gesamtmiete: 514,34 € Bezugsfertig ab: 14.07.2026 Eingestellt am: 03.07.2026 WBS: nicht erforderlich Etage: 4 von (insg. 11) Badezimmer: 1 Baujahr: 1989 Heizung: ZentralheizungFernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: 105,00 kWh/(a m²) Energieausweis: Verbrauchsausweis Badewanne Aufzug Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20575-9998.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "Wohnung in Lichtenberg, mit besonderem Wohnbedarf bis WBS 140 Alle Details Adresse: Huronseestraße 28, 10319, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 40,00 m² Kaltmiete: 280,00 € Nebenkosten: 80,00 € Gesamtmiete: 420,00 € Bezugsfertig ab: 16.09.2026 Eingestellt am: 18.05.2026 WBS: erforderlich Etage: von (insg. 6) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Photovoltaik Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14539-29.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "2-Zimmer-Wohnung (WBS 100-140 mit und ohne besonderem Wohnbedarf) Alle Details Adresse: Marius-Carpentier-Straße 14, 13587, Spandau Zimmeranzahl: 2,0 Wohnfläche: 50,00 m² Kaltmiete: 350,00 € Nebenkosten: 100,00 € Gesamtmiete: 550,00 € Bezugsfertig ab: 25.09.2026 Eingestellt am: 17.03.2026 WBS: erforderlich Etage: 2 von (insg. 6) Badezimmer: 1 Baujahr: 2026 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Barrierefrei Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14539-150.html?t=ibw",
+      "provider": "howoge",
+      "source_text": "2-Zimmer-Wohnung mit WBS bis 140 Alle Details Adresse: Marius-Carpentier-Straße 16, 13587, Spandau Zimmeranzahl: 2,0 Wohnfläche: 42,00 m² Kaltmiete: 294,00 € Nebenkosten: 84,00 € Gesamtmiete: 378,00 € Bezugsfertig ab: 02.03.2026 Eingestellt am: 02.03.2026 WBS: erforderlich Etage: 4 von (insg. 6) Badezimmer: 1 Baujahr: 2026 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Barrierefrei Eine Wohnung der",
+      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-70806-0101-0096/",
+      "provider": "gewobag",
+      "source_text": "für Senioren Bezirk Falkenhagener Feld Adresse Eiserfelder Ring 9, 13583 Berlin/Spandau WohnAktiv! ab 60 Jahren Fläche 1 Zimmer | 25,90 m² Frei ab 01.11.2026 Gesamtmiete ab 485,60€ besondere Eigenschaften Breitbandkabelanschluss kein barrierearmer Zugang bis zum Mietobjekt (ab 4 Stufen) Warmwasserversorgung dezentral - Durchlauferhitzer Barrierearme Wohnungsgestaltung Balkon/Terasse Keller Fahrstuhl Haustiere erlaubt Mietangebot ansehen",
+      "source": "https://www.gewobag.de/fuer-mietinteressentinnen/suche/wohnung/?gesamtmiete_von&gesamtmiete_bis&gesamtflaeche_von&gesamtflaeche_bis&zimmer_von&zimmer_bis&sort-by",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00281-0101-0015/",
+      "provider": "gewobag",
+      "source_text": "Geförderte Wohnung auch für mittlere Einkommen – jetzt checken! Bezirk Prenzlauer Berg Adresse Einsteinstr. 4A, 10409 Berlin/Pankow Einkommensgrenzen beachten Fläche 1 Zimmer | 32,85 m² Frei ab 01.12.2026 Gesamtmiete ab 431,55€ besondere Eigenschaften Dusche Elektroherd Breitbandkabelanschluss Fliesenboden barrierearme Wohnung Fernheizung/Zentralheizung Fern-/Zentralwarmwasserversorgung Kunststoff-Bodenbelag Mietangebot ansehen",
+      "source": "https://www.gewobag.de/fuer-mietinteressentinnen/suche/wohnung/?gesamtmiete_von&gesamtmiete_bis&gesamtflaeche_von&gesamtflaeche_bis&zimmer_von&zimmer_bis&sort-by",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02520-0502-0272/",
+      "provider": "gewobag",
+      "source_text": "Geförderte Wohnung auch für mittlere Einkommen – jetzt checken! Bezirk Alt-Hohenschönhausen Adresse Große-Leege-Str. 68A, 13055 Berlin/Lichtenberg Renovierungsbedürftiges Singleappartement mit Balkon in Alt-Hohenschönhausen neu zu vermieten Fläche 1 Zimmer | 36,53 m² Frei ab 01.09.2026 Gesamtmiete ab 548,74€ besondere Eigenschaften Badewanne Elektroherd Rückkanalfähiger Breitbandkabelanschluss kein barrierearmer Zugang bis zum Mietobjekt (ab 4 Stufen) Fernheizung/Zentralheizung Fern-/Zentralwarmwasserversorgung Balkon/Terasse Keller Mietangebot ansehen",
+      "source": "https://www.gewobag.de/fuer-mietinteressentinnen/suche/wohnung/?gesamtmiete_von&gesamtmiete_bis&gesamtflaeche_von&gesamtflaeche_bis&zimmer_von&zimmer_bis&sort-by",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6011-31047-0104-0073/",
+      "provider": "gewobag",
+      "source_text": "Bekomme ich einen WBS? WBS erforderlich Bezirk Siemensstadt Adresse Rotfederstraße 60, 13599 Berlin/Spandau Single-Wohnung im Erstbezug / WBS mit besonderem Wohnbedarf Fläche 1 Zimmer | 34,83 m² Frei ab 01.08.2026 Gesamtmiete ab 376,17€ besondere Eigenschaften Fernheizung/Zentralheizung Fern-/Zentralwarmwasserversorgung Handtuchheizkörper Fußbodenheizung Barrierearme Wohnungsgestaltung Balkon/Terasse Fahrstuhl Haustiere erlaubt Mietangebot ansehen",
+      "source": "https://www.gewobag.de/fuer-mietinteressentinnen/suche/wohnung/?gesamtmiete_von&gesamtmiete_bis&gesamtflaeche_von&gesamtflaeche_bis&zimmer_von&zimmer_bis&sort-by",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01008-0202-0042/",
+      "provider": "gewobag",
+      "source_text": "Geförderte Wohnung auch für mittlere Einkommen – jetzt checken! Bezirk Haselhorst Adresse Burscheider Weg 58A, 13599 Berlin/Spandau Helle 1-Zimmer-Wohnung mit Balkon und Tageslichtbad für Selbstrenovierer – provisionsfrei Fläche 1 Zimmer | 34,17 m² Frei ab 01.06.2026 Gesamtmiete ab 526,97€ besondere Eigenschaften Handtuchheizkörper Rückkanalfähiger Breitbandkabelanschluss kein barrierearmer Zugang bis zum Mietobjekt (ab 4 Stufen) Fernheizung/Zentralheizung Fern-/Zentralwarmwasserversorgung Balkon/Terasse Keller Haustiere erlaubt Mietangebot ansehen",
+      "source": "https://www.gewobag.de/fuer-mietinteressentinnen/suche/wohnung/?gesamtmiete_von&gesamtmiete_bis&gesamtflaeche_von&gesamtflaeche_bis&zimmer_von&zimmer_bis&sort-by",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01230-0102-0094/",
+      "provider": "gewobag",
+      "source_text": "Bekomme ich einen WBS? für Senioren WBS erforderlich Bezirk Wittenau Adresse Spießweg 38, 13437 Berlin/Reinickendorf Seniorenwohnung 60+ mit Notwendigkeit eines Wohnberechtigungsscheins Fläche 1 Zimmer | 35,78 m² Frei ab 01.05.2026 Gesamtmiete ab 527,52€ besondere Eigenschaften Breitbandkabelanschluss Fliesenboden barrierearme Wohnung Barrierearmer Zugang bis zum Mietobjekt Fernheizung/Zentralheizung Warmwasserversorgung dezentral - Durchlauferhitzer Barrierearme Objektgestaltung Spüle Mietangebot ansehen",
+      "source": "https://www.gewobag.de/fuer-mietinteressentinnen/suche/wohnung/?gesamtmiete_von&gesamtmiete_bis&gesamtflaeche_von&gesamtflaeche_bis&zimmer_von&zimmer_bis&sort-by",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.degewo.de/immosuche/details/neues-wohnglueck-fuer-studierende-auszubildende-neubau-mit-wbs-mit-besonderem-wohnbedarf",
+      "provider": "degewo",
+      "source_text": "Neues Wohnglück für Studierende/Auszubildende - Neubau mit WBS mit besonderem Wohnbedarf Am Bahndamm 31 | Köpenick Nord Mit WBS Barrierefrei Aufzug Dusche Warmmiete 391,38 € 1 Zimmer 35,58 m² 15.12.2026 frei ab",
+      "source": "https://www.degewo.de/immosuche",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.degewo.de/immosuche/details/am-bahndamm-31-modern-wohnen-fuer-studierende-und-auszubildende-mit-wbs-5",
+      "provider": "degewo",
+      "source_text": "Am Bahndamm 31 – Modern wohnen für Studierende und Auszubildende mit WBS Am Bahndamm 31 | Köpenick Nord Mit WBS Barrierefrei Aufzug Dusche Warmmiete 400,18 € 1 Zimmer 36,38 m² 15.12.2026 frei ab",
+      "source": "https://www.degewo.de/immosuche",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.degewo.de/immosuche/details/gemuetliche-1-zimmer-wohnung-nur-mit-wbs",
+      "provider": "degewo",
+      "source_text": "Gemütliche 1-Zimmer-Wohnung - nur mit WBS Clara-Müller-Jahnke-Straße 23 | Friedrichshagen Mit WBS Warmmiete 465,86 € 1 Zimmer 42,39 m² sofort frei ab",
+      "source": "https://www.degewo.de/immosuche",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.degewo.de/immosuche/details/neubau-in-altglienicke-modernes-wohnen-im-gruenen-mit-wbs-140-mit-besonderem-wohnbedarf",
+      "provider": "degewo",
+      "source_text": "*Neubau in Altglienicke – modernes Wohnen im Grünen mit WBS 140 mit besonderem Wohnbedarf* Kleeblattstraße 10 | Altglienicke Mit WBS Dusche Warmmiete 473,82 € 1 Zimmer 43,59 m² 01.01.2027 frei ab",
+      "source": "https://www.degewo.de/immosuche",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gesobau.de/mieten/wohnungssuche/detailseite/wilhelmsruher-damm-10-00920-00001-1003-a43cf154-556a-4207-be7e-76a03ef2f875/",
+      "provider": "gesobau",
+      "source_text": "Wohnen in Gemeinschaft Seniorengerechtes Wohnen mit WBS-berechtigtem Einkommen Märkisches Viertel Wilhelmsruher Damm 148, 13439 Berlin 496,93 € 1 Zimmer 33,78 m²",
+      "source": "https://www.gesobau.de/mieten/wohnungssuche/",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gesobau.de/mieten/wohnungssuche/detailseite/dietzgenstrasse-10-01598-00003-1057-07b25e8a-e57f-4580-bc95-3df0675ba528/",
+      "provider": "gesobau",
+      "source_text": "Platz für dich & dein Leben -- willkommen im neuen Zuhause Niederschönhausen Dietzgenstraße 80, 13156 Berlin 971,58 € 1 Zimmer 42,91 m²",
+      "source": "https://www.gesobau.de/mieten/wohnungssuche/",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gesobau.de/mieten/wohnungssuche/detailseite/johann-georg-strasse-10-00207-00001-1013-157c7d87-038b-42a6-a766-6975142951b4/",
+      "provider": "gesobau",
+      "source_text": "Smart wohnen -- kompakt, zentral, dein Stil Wilmersdorf Johann-Georg-Straße 9 A, 10709 Berlin 1.326,12 € 1 Zimmer 59,67 m²",
+      "source": "https://www.gesobau.de/mieten/wohnungssuche/",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gesobau.de/mieten/wohnungssuche/detailseite/hellersdorfer-strasse-10-03209-00002-1027-9620d72c-00c0-440f-b9ab-4c3bb29c2951/",
+      "provider": "gesobau",
+      "source_text": "WBS 220 WBS Mehr Platz für das Leben zu zweit mit WBS 220 Hellersdorf Hellersdorfer Straße 91B, 12619 Berlin 801,08 € 2 Zimmer 51,73 m²",
+      "source": "https://www.gesobau.de/mieten/wohnungssuche/",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gesobau.de/mieten/wohnungssuche/detailseite/wilhelmsruher-damm-10-00920-00001-1414-c038a95f-d8c5-4310-94a5-052db5b1e43d/",
+      "provider": "gesobau",
+      "source_text": "Wohnen in Gemeinschaft Sicher und seniorengerecht – Wohnen mit Komfort Märkisches Viertel Wilhelmsruher Damm 148, 13439 Berlin 496,93 € 1 Zimmer 33,78 m²",
+      "source": "https://www.gesobau.de/mieten/wohnungssuche/",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.gesobau.de/mieten/wohnungssuche/detailseite/gruentaler-strasse-10-00173-00002-1029-bbaa472c-9a43-4746-9a39-6801f88defff/",
+      "provider": "gesobau",
+      "source_text": "Geräumige 2 Zimmer im freifinanzierten Neubau in Berlin-Wedding Gesundbrunnen Grüntaler Straße 50B, 13359 Berlin 1.478,09 € 2 Zimmer 57,98 m²",
+      "source": "https://www.gesobau.de/mieten/wohnungssuche/",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.stadtundland.de/wohnungssuche/1050%2F8129%2F00035",
+      "provider": "stadtundland",
+      "source_text": "Jenaer Straße 54, 12627 Berlin 1 Zimmer 36,37 m² Quadratmeter – Seniorenwohnung mit Duschbad und schickem Einbauschrank im Flur! . Element 3 von 10 Kaltmiete 340,79 € Nebenkosten 79 € Heizkosten 48 € Gesamtmiete 467,79 € Weitere Informationen zur Immobilie: 1 Zimmer 36,37 m² – Seniorenwohnung mit Duschbad und schickem Einbauschrank im Flur!",
+      "source": "https://stadtundland.de/wohnungssuche",
+      "source_snapshot_utc": "2026-11-30T19:15:50.123770+00:00"
+    },
+    {
+      "url": "https://www.degewo.de/de/properties/W1100-22215-0034-0102.html",
+      "provider": "degewo",
+      "source_text": "Schöne 1-Zimmer-Wohnung Alle Details Adresse: Gartenfelder Straße 47C, 13599, Spandau Zimmeranzahl: 1,0 Wohnfläche: 30,34 m² Kaltmiete: 302,79 € Nebenkosten: 61,28 € Gesamtmiete: 399,87 € Bezugsfertig ab: 01.01.2027 Eingestellt am: 27.11.2026 WBS: unbekannt Etage: 1 von (insg. 4) Badezimmer: 1 Baujahr: 1960 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Eine Wohnung der",
       "source": "https://www.inberlinwohnen.de/wohnungsfinder",
       "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
     },
@@ -26,20 +516,6 @@
       "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6027-32595-0102-0094",
       "provider": "gewobag",
       "source_text": "Gemütliches Apartment mit Fußbodenheizung im Erstbezug / WBS erforderlich (160, 180 oder 220 %) Alle Details Adresse: Landsberger Allee 341, 13055, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 29,05 m² Kaltmiete: 334,08 € Nebenkosten: 72,63 € Gesamtmiete: 479,34 € Bezugsfertig ab: 01.11.2026 Eingestellt am: 27.11.2026 WBS: erforderlich Etage: 1 von (insg. 8) Badezimmer: 1 Baujahr: 2026 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Aufzug Barrierefrei Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6027-32595-0101-0009-VMS",
-      "provider": "gewobag",
-      "source_text": "Charmante Wohnung für Azubis und Studierende/ WBS 160 / 180 oder 220 % erforderlich Alle Details Adresse: Hofheimer Straße 10, 13055, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 27,20 m² Kaltmiete: 312,80 € Nebenkosten: 68,00 € Gesamtmiete: 448,80 € Bezugsfertig ab: 18.11.2026 Eingestellt am: 27.11.2026 WBS: erforderlich Etage: 1 von (insg. 8) Badezimmer: 1 Baujahr: 2026 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Aufzug Barrierefrei Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6027-32595-0101-0001-VMS",
-      "provider": "gewobag",
-      "source_text": "Gemütliche Wohnung für Studierende und Azubis / WBS erforderlich (160, 180 oder 220%) Alle Details Adresse: Hofheimer Straße 10, 13055, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 23,72 m² Kaltmiete: 272,78 € Nebenkosten: 59,30 € Gesamtmiete: 391,38 € Bezugsfertig ab: 18.11.2026 Eingestellt am: 27.11.2026 WBS: erforderlich Etage: 1 von (insg. 8) Badezimmer: 1 Baujahr: 2026 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Aufzug Keller Eine Wohnung der",
       "source": "https://www.inberlinwohnen.de/wohnungsfinder",
       "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
     },
@@ -72,367 +548,10 @@
       "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
     },
     {
-      "url": "https://www.degewo.de/de/properties/W1100-41908-0095-0103.html",
-      "provider": "degewo",
-      "source_text": "*Neubau in Altglienicke – modernes Wohnen im Grünen mit WBS 140 mit besonderem Wohnbedarf* Alle Details Adresse: Kleeblattstraße 10, 12524, Treptow-Köpenick Zimmeranzahl: 1,0 Wohnfläche: 43,59 m² Kaltmiete: 305,13 € Nebenkosten: 91,97 € Gesamtmiete: 473,82 € Bezugsfertig ab: 01.01.2027 Eingestellt am: 26.11.2026 WBS: erforderlich Etage: 1 von (insg. 3) Badezimmer: 1 Baujahr: 2027 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
       "url": "https://www.gesobau.de/?immo_ref=10-00983-00005-1176-9131bd85-e90b-4b31-bea1-43ebddd56bb1",
       "provider": "gesobau",
       "source_text": "Exklusiv für Studis/Azubis - schönes WG-Zimmer in 3-Zimmer-Wohnung Alle Details Adresse: Roedernallee 118C, 13437, Reinickendorf Zimmeranzahl: 1,0 Wohnfläche: 28,56 m² Kaltmiete: 380,00 € Nebenkosten: unbekannt € Gesamtmiete: 442,48 € Bezugsfertig ab: 16.12.2026 Eingestellt am: 25.11.2026 WBS: erforderlich Etage: 2 von (insg. 4) Badezimmer: 2 Baujahr: 2026 Heizung: ZentralheizungGasheizung Hauptenergieträger: Gas Energieverbrauchskennwert: 25,40 kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
       "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20551-90.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "1-Zimmer-Wohnung mit Balkon Alle Details Adresse: Sewanstraße 256C, 10319, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 35,00 m² Kaltmiete: 245,00 € Nebenkosten: 70,00 € Gesamtmiete: 367,50 € Bezugsfertig ab: 25.11.2026 Eingestellt am: 25.11.2026 WBS: erforderlich Etage: 3 von (insg. 7) Badezimmer: 1 Baujahr: 2026 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Photovoltaik Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20551-81.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "1-Zimmer-Wohnung mit Balkon Alle Details Adresse: Sewanstraße 256C, 10319, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 34,00 m² Kaltmiete: 238,00 € Nebenkosten: 68,00 € Gesamtmiete: 357,00 € Bezugsfertig ab: 25.11.2026 Eingestellt am: 25.11.2026 WBS: erforderlich Etage: 1 von (insg. 7) Badezimmer: 1 Baujahr: 2026 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Photovoltaik Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20551-33.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "1-Zimmer-Wohnung mit Balkon Alle Details Adresse: Sewanstraße 256A, 10319, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 35,00 m² Kaltmiete: 245,00 € Nebenkosten: 70,00 € Gesamtmiete: 367,50 € Bezugsfertig ab: 25.11.2026 Eingestellt am: 25.11.2026 WBS: erforderlich Etage: 6 von (insg. 8) Badezimmer: 1 Baujahr: 2026 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Photovoltaik Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.gesobau.de/?immo_ref=10-00983-00005-1038-05425ec3-4742-4297-be09-5349d02ab4a2",
-      "provider": "gesobau",
-      "source_text": "Exklusiv für Studis/Azubis - gemütliches Zimmer in 2er-WG zu vermieten Alle Details Adresse: Roedernallee 118C, 13437, Reinickendorf Zimmeranzahl: 1,0 Wohnfläche: 26,81 m² Kaltmiete: 380,00 € Nebenkosten: unbekannt € Gesamtmiete: 436,48 € Bezugsfertig ab: 16.12.2026 Eingestellt am: 25.11.2026 WBS: erforderlich Etage: 1 von (insg. 4) Badezimmer: 1 Baujahr: 2026 Heizung: ZentralheizungGasheizung Hauptenergieträger: Gas Energieverbrauchskennwert: 25,40 kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.gesobau.de/?immo_ref=10-03247-00023-1448-6b3cba6b-392e-4a9b-92e3-ec5f06fbb727",
-      "provider": "gesobau",
-      "source_text": "Nur für Studierende: WG-Zimmer auf dem GESOcampus Alle Details Adresse: Kastanienallee 51, 12627, Marzahn-Hellersdorf Zimmeranzahl: 1,0 Wohnfläche: 25,04 m² Kaltmiete: 327,37 € Nebenkosten: 115,39 € Gesamtmiete: 480,00 € Bezugsfertig ab: 24.11.2026 Eingestellt am: 24.11.2026 WBS: nicht erforderlich Etage: 2 von (insg. 5) Badezimmer: 1 Baujahr: 2023 Heizung: FußbodenheizungFernwärme Hauptenergieträger: Fernwärme Energieverbrauchskennwert: 54,00 kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.gesobau.de/?immo_ref=10-03247-00023-1457-b5e9b0c4-3a98-4e1e-b892-1511c749df2d",
-      "provider": "gesobau",
-      "source_text": "Nur für Studierende: WG-Zimmer auf dem GESOcampus Alle Details Adresse: Kastanienallee 51, 12627, Marzahn-Hellersdorf Zimmeranzahl: 1,0 Wohnfläche: 24,98 m² Kaltmiete: 327,55 € Nebenkosten: 115,30 € Gesamtmiete: 480,00 € Bezugsfertig ab: 24.11.2026 Eingestellt am: 24.11.2026 WBS: nicht erforderlich Etage: 2 von (insg. 5) Badezimmer: 1 Baujahr: 2023 Heizung: FußbodenheizungFernwärme Hauptenergieträger: Fernwärme Energieverbrauchskennwert: 54,00 kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.gesobau.de/?immo_ref=10-00920-00001-1605-a05d1369-f056-49f8-9ac2-e899d7cd00b4",
-      "provider": "gesobau",
-      "source_text": "Exklusives Wohnen - Komfort für Menschen ab 60 Jahren Alle Details Adresse: Wilhelmsruher Damm 148, 13439, Reinickendorf Zimmeranzahl: 1,0 Wohnfläche: 34,08 m² Kaltmiete: 408,96 € Nebenkosten: 85,19 € Gesamtmiete: 527,51 € Bezugsfertig ab: 16.01.2027 Eingestellt am: 17.11.2026 WBS: nicht erforderlich Etage: 6 von (insg. 8) Badezimmer: 1 Baujahr: 1974 Heizung: Fernwärme Hauptenergieträger: Fernwärme Energieverbrauchskennwert: 69,70 kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Barrierefrei Keller Seniorenwohnung Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-27668-9989.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "2-Zimmer-Wohnung mit WBS bis 140 Alle Details Adresse: Mahlower Straße 44, 12557, Treptow-Köpenick Zimmeranzahl: 2,0 Wohnfläche: 50,00 m² Kaltmiete: 350,00 € Nebenkosten: 100,00 € Gesamtmiete: 525,00 € Bezugsfertig ab: 16.01.2027 Eingestellt am: 12.11.2026 WBS: erforderlich Etage: 2 von (insg. 7) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Fernwärme Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Barrierefrei Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-27668-9982.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "1-Zimmer-Wohnung mit WBS bis 140 mit besonderem Wohnbedarf Alle Details Adresse: Mahlower Straße 44, 12557, Treptow-Köpenick Zimmeranzahl: 1,0 Wohnfläche: 35,00 m² Kaltmiete: 245,00 € Nebenkosten: 70,00 € Gesamtmiete: 367,50 € Bezugsfertig ab: 16.01.2027 Eingestellt am: 12.11.2026 WBS: erforderlich Etage: 1 von (insg. 7) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Fernwärme Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-27668-9981.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "2-Zimmer-Wohnung mit WBS bis 140 mit besonderem Wohnbedarf Alle Details Adresse: Mahlower Straße 44, 12557, Treptow-Köpenick Zimmeranzahl: 2,0 Wohnfläche: 50,00 m² Kaltmiete: 350,00 € Nebenkosten: 100,00 € Gesamtmiete: 525,00 € Bezugsfertig ab: 16.01.2027 Eingestellt am: 12.11.2026 WBS: erforderlich Etage: 2 von (insg. 7) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Fernwärme Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Barrierefrei Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14538-9999.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "1- Zimmer- Wohnung (140 WBS) Alle Details Adresse: Rosenfelder Ring 88, 10315, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 41,00 m² Kaltmiete: 287,00 € Nebenkosten: 82,00 € Gesamtmiete: 430,50 € Bezugsfertig ab: 16.02.2027 Eingestellt am: 11.11.2026 WBS: erforderlich Etage: 1 von (insg. 8) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Barrierefrei Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14538-9995.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "2- Zimmer- Wohnung (140 WBS) Alle Details Adresse: Rosenfelder Ring 88, 10315, Lichtenberg Zimmeranzahl: 2,0 Wohnfläche: 49,00 m² Kaltmiete: 343,00 € Nebenkosten: 98,00 € Gesamtmiete: 514,50 € Bezugsfertig ab: 16.02.2027 Eingestellt am: 11.11.2026 WBS: erforderlich Etage: 2 von (insg. 8) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Barrierefrei Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14538-89.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "1-Zimmer-Wohnung (180 WBS) Alle Details Adresse: Rosenfelder Ring 86, 10315, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 31,00 m² Kaltmiete: 294,50 € Nebenkosten: 62,00 € Gesamtmiete: 403,00 € Bezugsfertig ab: 16.02.2027 Eingestellt am: 11.11.2026 WBS: erforderlich Etage: 1 von (insg. 8) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14538-156.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "1-Zimmer-Wohnung (180 WBS) Alle Details Adresse: Rosenfelder Ring 86, 10315, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 32,00 m² Kaltmiete: 304,00 € Nebenkosten: 64,00 € Gesamtmiete: 416,00 € Bezugsfertig ab: 16.02.2027 Eingestellt am: 11.11.2026 WBS: erforderlich Etage: 7 von (insg. 8) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14538-112.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "1-Zimmer-Wohnung (220 WBS) Alle Details Adresse: Rosenfelder Ring 86, 10315, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 32,00 m² Kaltmiete: 368,00 € Nebenkosten: 64,00 € Gesamtmiete: 480,00 € Bezugsfertig ab: 16.02.2027 Eingestellt am: 11.11.2026 WBS: erforderlich Etage: 3 von (insg. 8) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-10506-162.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "Neue Wohnung mit WBS 100-140 mit besonderen Wohnbedarf! Alle Details Adresse: Genslerstraße 40, 13055, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 36,00 m² Kaltmiete: 241,20 € Nebenkosten: 72,00 € Gesamtmiete: 367,20 € Bezugsfertig ab: 06.11.2026 Eingestellt am: 06.11.2026 WBS: erforderlich Etage: 4 von (insg. 3) Badezimmer: 1 Baujahr: 1940 Heizung: Zentralheizung Hauptenergieträger: Fernwärme Energieverbrauchskennwert: 111,70 kWh/(a m²) Energieausweis: Verbrauchsausweis Balkon / Loggia / Terrasse Dusche Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://stadtundland.de/wohnungssuche/1001%2F5145%2F00033",
-      "provider": "stadtundland",
-      "source_text": "1 Zimmer, ab sofort! Alle Details Adresse: Kaiser-Wilhelm-Straße 113D, 12247, Steglitz-Zehlendorf Zimmeranzahl: 1,0 Wohnfläche: 28,93 m² Kaltmiete: 297,86 € Nebenkosten: 71,00 € Gesamtmiete: 403,86 € Bezugsfertig ab: 28.11.2026 Eingestellt am: 04.11.2026 WBS: nicht erforderlich Etage: 2 von (insg. 3) Badezimmer: unbekannt Baujahr: 1955 Heizung: ZentralheizungÖlheizungGasheizung Hauptenergieträger: unbekannt Energieverbrauchskennwert: 216,30 kWh/(a m²) Energieausweis: Verbrauchsausweis Balkon / Loggia / Terrasse Dusche Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14559-465.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "*** WBS 100 mit bes. Wohnbedarf erfolgreich - 2 Zimmer mit Balkon und Keller sucht Sie *** Alle Details Adresse: Mohnweg 13, 12524, Treptow-Köpenick Zimmeranzahl: 2,0 Wohnfläche: 51,00 m² Kaltmiete: 366,90 € Nebenkosten: 102,00 € Gesamtmiete: 545,40 € Bezugsfertig ab: 03.11.2026 Eingestellt am: 03.11.2026 WBS: erforderlich Etage: 3 von (insg. 4) Badezimmer: 1 Baujahr: 2025 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Fernwärme Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.degewo.de/de/properties/W1300-41906-0012-0120.html",
-      "provider": "degewo",
-      "source_text": "Am Bahndamm 31 – Modern wohnen für Studierende und Auszubildende mit WBS Alle Details Adresse: Am Bahndamm 31, 12555, Treptow-Köpenick Zimmeranzahl: 1,0 Wohnfläche: 36,38 m² Kaltmiete: 254,66 € Nebenkosten: 80,40 € Gesamtmiete: 400,18 € Bezugsfertig ab: 15.12.2026 Eingestellt am: 02.11.2026 WBS: erforderlich Etage: 1 von (insg. 5) Badezimmer: 1 Baujahr: 2026 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Barrierefrei Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14576-507.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "Möbliertes Apartment für Studenten, Azubis oder Berufseinsteiger! Alle Details Adresse: Karl-Ziegler-Straße 5, 12489, Treptow-Köpenick Zimmeranzahl: 1,0 Wohnfläche: 24,00 m² Kaltmiete: 370,00 € Nebenkosten: 150,00 € Gesamtmiete: 520,00 € Bezugsfertig ab: 01.11.2026 Eingestellt am: 29.10.2026 WBS: nicht erforderlich Etage: 1 von (insg. 5) Badezimmer: 1 Baujahr: 2022 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Fernwärme Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14576-457.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "Möbliertes Apartment für Studenten, Azubis oder Berufseinsteiger! Alle Details Adresse: Karl-Ziegler-Straße 3, 12489, Treptow-Köpenick Zimmeranzahl: 1,0 Wohnfläche: 24,00 m² Kaltmiete: 370,00 € Nebenkosten: 150,00 € Gesamtmiete: 520,00 € Bezugsfertig ab: 01.11.2026 Eingestellt am: 29.10.2026 WBS: nicht erforderlich Etage: 3 von (insg. 5) Badezimmer: 1 Baujahr: 2022 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Fernwärme Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20551-48.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "1-Zimmer-Wohnung mit Balkon in Friedrichsfelde Alle Details Adresse: Sewanstraße 256B, 10319, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 35,00 m² Kaltmiete: 245,00 € Nebenkosten: 70,00 € Gesamtmiete: 367,50 € Bezugsfertig ab: 27.10.2026 Eingestellt am: 27.10.2026 WBS: erforderlich Etage: 1 von (insg. 6) Badezimmer: 1 Baujahr: 2026 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Photovoltaik Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.degewo.de/de/properties/W1300-41906-0023-0210.html",
-      "provider": "degewo",
-      "source_text": "Neues Wohnglück für Studierende/Auszubildende - Neubau mit WBS mit besonderem Wohnbedarf Alle Details Adresse: Am Bahndamm 31, 12555, Treptow-Köpenick Zimmeranzahl: 1,0 Wohnfläche: 35,58 m² Kaltmiete: 249,06 € Nebenkosten: 78,63 € Gesamtmiete: 391,38 € Bezugsfertig ab: 15.12.2026 Eingestellt am: 14.10.2026 WBS: erforderlich Etage: 2 von (insg. 5) Badezimmer: 1 Baujahr: 2026 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Barrierefrei Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-27697-9999.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "1-Zimmer-Wohnung in Berlin Alle Details Adresse: Schkeuditzer Straße 3C, 12627, Marzahn-Hellersdorf Zimmeranzahl: 1,0 Wohnfläche: 29,00 m² Kaltmiete: 397,30 € Nebenkosten: 58,00 € Gesamtmiete: 498,80 € Bezugsfertig ab: 16.11.2026 Eingestellt am: 06.10.2026 WBS: nicht erforderlich Etage: 1 von (insg. 7) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-27697-9994.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "1-Zimmer-Wohnung mit WBS 180-220 Alle Details Adresse: Schkeuditzer Straße 3C, 12627, Marzahn-Hellersdorf Zimmeranzahl: 1,0 Wohnfläche: 29,00 m² Kaltmiete: 333,50 € Nebenkosten: 58,00 € Gesamtmiete: 435,00 € Bezugsfertig ab: 10.11.2026 Eingestellt am: 06.10.2026 WBS: erforderlich Etage: 1 von (insg. 7) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Garten Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-27697-9993.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "1-Zimmer-Wohnung mit WBS bis 140 mit besonderem Wohnbedarf Alle Details Adresse: Schkeuditzer Straße 3A, 12627, Marzahn-Hellersdorf Zimmeranzahl: 1,0 Wohnfläche: 22,00 m² Kaltmiete: 154,00 € Nebenkosten: 44,00 € Gesamtmiete: 231,00 € Bezugsfertig ab: 16.11.2026 Eingestellt am: 06.10.2026 WBS: erforderlich Etage: 1 von (insg. 7) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Barrierefrei Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-27697-9992.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "2-Zimmer-Wohnung mit WBS bis 140 mit besonderem Wohnbedarf Alle Details Adresse: Schkeuditzer Straße 3, 12627, Marzahn-Hellersdorf Zimmeranzahl: 2,0 Wohnfläche: 46,00 m² Kaltmiete: 322,00 € Nebenkosten: 92,00 € Gesamtmiete: 483,00 € Bezugsfertig ab: 16.11.2026 Eingestellt am: 06.10.2026 WBS: erforderlich Etage: 2 von (insg. 7) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Garten Barrierefrei Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20551-43.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "1-Zimmer-Wohnung Alle Details Adresse: Sewanstraße 256A, 10319, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 35,00 m² Kaltmiete: 245,00 € Nebenkosten: 70,00 € Gesamtmiete: 367,50 € Bezugsfertig ab: 17.09.2026 Eingestellt am: 17.09.2026 WBS: erforderlich Etage: 8 von (insg. 8) Badezimmer: 1 Baujahr: 2026 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Photovoltaik Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-26484-9995.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "Ihr neues zu Hause mit WBS (100 bis 140) Alle Details Adresse: Köpenicker Allee 131, 10318, Lichtenberg Zimmeranzahl: 2,0 Wohnfläche: 41,00 m² Kaltmiete: 287,00 € Nebenkosten: 82,00 € Gesamtmiete: 430,50 € Bezugsfertig ab: 16.10.2026 Eingestellt am: 06.08.2026 WBS: erforderlich Etage: 2 von (insg. 5) Badezimmer: 1 Baujahr: 2026 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Fernwärme Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Barrierefrei Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-26484-9994.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "Ihr neues zu Hause mit WBS (100 bis 140) Alle Details Adresse: Köpenicker Allee 131, 10318, Lichtenberg Zimmeranzahl: 2,0 Wohnfläche: 41,00 m² Kaltmiete: 287,00 € Nebenkosten: 82,00 € Gesamtmiete: 430,50 € Bezugsfertig ab: 16.10.2026 Eingestellt am: 06.08.2026 WBS: erforderlich Etage: 2 von (insg. 5) Badezimmer: 1 Baujahr: 2026 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Fernwärme Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Barrierefrei Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01036-1401-0557",
-      "provider": "gewobag",
-      "source_text": "Wohn Aktiv! Gemütliche Seniorenwohnung ab 55 Jahren an der Waterkant / WBS erforderlich Alle Details Adresse: Daumstraße 52A, 13599, Spandau Zimmeranzahl: 1,0 Wohnfläche: 27,65 m² Kaltmiete: 362,98 € Nebenkosten: 81,57 € Gesamtmiete: 501,23 € Bezugsfertig ab: 01.11.2026 Eingestellt am: 04.08.2026 WBS: erforderlich Etage: 1 von (insg. 5) Badezimmer: 1 Baujahr: 2026 Heizung: Zentralheizung Hauptenergieträger: unbekannt Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Aufzug Barrierefrei Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14539-174.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "Wohnung in Berlin Alle Details Adresse: Marius-Carpentier-Straße 16, 13587, Spandau Zimmeranzahl: 2,0 Wohnfläche: 50,00 m² Kaltmiete: 350,00 € Nebenkosten: 100,00 € Gesamtmiete: 550,00 € Bezugsfertig ab: 10.07.2026 Eingestellt am: 10.07.2026 WBS: erforderlich Etage: 6 von (insg. 6) Badezimmer: 1 Baujahr: 2026 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20575-9998.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "Wohnung in Lichtenberg, mit besonderem Wohnbedarf bis WBS 140 Alle Details Adresse: Huronseestraße 28, 10319, Lichtenberg Zimmeranzahl: 1,0 Wohnfläche: 40,00 m² Kaltmiete: 280,00 € Nebenkosten: 80,00 € Gesamtmiete: 420,00 € Bezugsfertig ab: 16.09.2026 Eingestellt am: 18.05.2026 WBS: erforderlich Etage: von (insg. 6) Badezimmer: 1 Baujahr: 2026 Heizung: Fußbodenheizung Hauptenergieträger: Photovoltaik Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Aufzug Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14539-29.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "2-Zimmer-Wohnung (WBS 100-140 mit und ohne besonderem Wohnbedarf) Alle Details Adresse: Marius-Carpentier-Straße 14, 13587, Spandau Zimmeranzahl: 2,0 Wohnfläche: 50,00 m² Kaltmiete: 350,00 € Nebenkosten: 100,00 € Gesamtmiete: 550,00 € Bezugsfertig ab: 25.09.2026 Eingestellt am: 17.03.2026 WBS: erforderlich Etage: 2 von (insg. 6) Badezimmer: 1 Baujahr: 2026 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Barrierefrei Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1771-14539-150.html?t=ibw",
-      "provider": "howoge",
-      "source_text": "2-Zimmer-Wohnung mit WBS bis 140 Alle Details Adresse: Marius-Carpentier-Straße 16, 13587, Spandau Zimmeranzahl: 2,0 Wohnfläche: 42,00 m² Kaltmiete: 294,00 € Nebenkosten: 84,00 € Gesamtmiete: 378,00 € Bezugsfertig ab: 02.03.2026 Eingestellt am: 02.03.2026 WBS: erforderlich Etage: 4 von (insg. 6) Badezimmer: 1 Baujahr: 2026 Heizung: FußbodenheizungZentralheizung Hauptenergieträger: Wärmepumpe Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Barrierefrei Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-70806-0101-0096/",
-      "provider": "gewobag",
-      "source_text": "für Senioren Bezirk Falkenhagener Feld Adresse Eiserfelder Ring 9, 13583 Berlin/Spandau WohnAktiv! ab 60 Jahren Fläche 1 Zimmer | 25,90 m² Frei ab 01.11.2026 Gesamtmiete ab 485,60€ besondere Eigenschaften Breitbandkabelanschluss kein barrierearmer Zugang bis zum Mietobjekt (ab 4 Stufen) Warmwasserversorgung dezentral - Durchlauferhitzer Barrierearme Wohnungsgestaltung Balkon/Terasse Keller Fahrstuhl Haustiere erlaubt Mietangebot ansehen",
-      "source": "https://www.gewobag.de/fuer-mietinteressentinnen/suche/wohnung/?gesamtmiete_von&gesamtmiete_bis&gesamtflaeche_von&gesamtflaeche_bis&zimmer_von&zimmer_bis&sort-by",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00281-0101-0015/",
-      "provider": "gewobag",
-      "source_text": "Geförderte Wohnung auch für mittlere Einkommen – jetzt checken! Bezirk Prenzlauer Berg Adresse Einsteinstr. 4A, 10409 Berlin/Pankow Einkommensgrenzen beachten Fläche 1 Zimmer | 32,85 m² Frei ab 01.12.2026 Gesamtmiete ab 431,55€ besondere Eigenschaften Dusche Elektroherd Breitbandkabelanschluss Fliesenboden barrierearme Wohnung Fernheizung/Zentralheizung Fern-/Zentralwarmwasserversorgung Kunststoff-Bodenbelag Mietangebot ansehen",
-      "source": "https://www.gewobag.de/fuer-mietinteressentinnen/suche/wohnung/?gesamtmiete_von&gesamtmiete_bis&gesamtflaeche_von&gesamtflaeche_bis&zimmer_von&zimmer_bis&sort-by",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02520-0502-0272/",
-      "provider": "gewobag",
-      "source_text": "Geförderte Wohnung auch für mittlere Einkommen – jetzt checken! Bezirk Alt-Hohenschönhausen Adresse Große-Leege-Str. 68A, 13055 Berlin/Lichtenberg Renovierungsbedürftiges Singleappartement mit Balkon in Alt-Hohenschönhausen neu zu vermieten Fläche 1 Zimmer | 36,53 m² Frei ab 01.09.2026 Gesamtmiete ab 548,74€ besondere Eigenschaften Badewanne Elektroherd Rückkanalfähiger Breitbandkabelanschluss kein barrierearmer Zugang bis zum Mietobjekt (ab 4 Stufen) Fernheizung/Zentralheizung Fern-/Zentralwarmwasserversorgung Balkon/Terasse Keller Mietangebot ansehen",
-      "source": "https://www.gewobag.de/fuer-mietinteressentinnen/suche/wohnung/?gesamtmiete_von&gesamtmiete_bis&gesamtflaeche_von&gesamtflaeche_bis&zimmer_von&zimmer_bis&sort-by",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6011-31047-0104-0073/",
-      "provider": "gewobag",
-      "source_text": "Bekomme ich einen WBS? WBS erforderlich Bezirk Siemensstadt Adresse Rotfederstraße 60, 13599 Berlin/Spandau Single-Wohnung im Erstbezug / WBS mit besonderem Wohnbedarf Fläche 1 Zimmer | 34,83 m² Frei ab 01.08.2026 Gesamtmiete ab 376,17€ besondere Eigenschaften Fernheizung/Zentralheizung Fern-/Zentralwarmwasserversorgung Handtuchheizkörper Fußbodenheizung Barrierearme Wohnungsgestaltung Balkon/Terasse Fahrstuhl Haustiere erlaubt Mietangebot ansehen",
-      "source": "https://www.gewobag.de/fuer-mietinteressentinnen/suche/wohnung/?gesamtmiete_von&gesamtmiete_bis&gesamtflaeche_von&gesamtflaeche_bis&zimmer_von&zimmer_bis&sort-by",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01008-0202-0042/",
-      "provider": "gewobag",
-      "source_text": "Geförderte Wohnung auch für mittlere Einkommen – jetzt checken! Bezirk Haselhorst Adresse Burscheider Weg 58A, 13599 Berlin/Spandau Helle 1-Zimmer-Wohnung mit Balkon und Tageslichtbad für Selbstrenovierer – provisionsfrei Fläche 1 Zimmer | 34,17 m² Frei ab 01.06.2026 Gesamtmiete ab 526,97€ besondere Eigenschaften Handtuchheizkörper Rückkanalfähiger Breitbandkabelanschluss kein barrierearmer Zugang bis zum Mietobjekt (ab 4 Stufen) Fernheizung/Zentralheizung Fern-/Zentralwarmwasserversorgung Balkon/Terasse Keller Haustiere erlaubt Mietangebot ansehen",
-      "source": "https://www.gewobag.de/fuer-mietinteressentinnen/suche/wohnung/?gesamtmiete_von&gesamtmiete_bis&gesamtflaeche_von&gesamtflaeche_bis&zimmer_von&zimmer_bis&sort-by",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01230-0102-0094/",
-      "provider": "gewobag",
-      "source_text": "Bekomme ich einen WBS? für Senioren WBS erforderlich Bezirk Wittenau Adresse Spießweg 38, 13437 Berlin/Reinickendorf Seniorenwohnung 60+ mit Notwendigkeit eines Wohnberechtigungsscheins Fläche 1 Zimmer | 35,78 m² Frei ab 01.05.2026 Gesamtmiete ab 527,52€ besondere Eigenschaften Breitbandkabelanschluss Fliesenboden barrierearme Wohnung Barrierearmer Zugang bis zum Mietobjekt Fernheizung/Zentralheizung Warmwasserversorgung dezentral - Durchlauferhitzer Barrierearme Objektgestaltung Spüle Mietangebot ansehen",
-      "source": "https://www.gewobag.de/fuer-mietinteressentinnen/suche/wohnung/?gesamtmiete_von&gesamtmiete_bis&gesamtflaeche_von&gesamtflaeche_bis&zimmer_von&zimmer_bis&sort-by",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.degewo.de/immosuche/details/neubau-in-altglienicke-modernes-wohnen-im-gruenen-mit-wbs-140-mit-besonderem-wohnbedarf",
-      "provider": "degewo",
-      "source_text": "*Neubau in Altglienicke – modernes Wohnen im Grünen mit WBS 140 mit besonderem Wohnbedarf* Kleeblattstraße 10 | Altglienicke Mit WBS Dusche Warmmiete 473,82 € 1 Zimmer 43,59 m² 01.01.2027 frei ab",
-      "source": "https://www.degewo.de/immosuche",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.degewo.de/immosuche/details/wohnen-im-gruenen-nur-mit-wbs-100-mit-besonderem-wohnbedarf",
-      "provider": "degewo",
-      "source_text": "Wohnen im grünen - nur mit WBS 100 mit besonderem Wohnbedarf Clara-Müller-Jahnke-Straße 41 | Friedrichshagen Mit WBS Aufzug Warmmiete 468,62 € 1 Zimmer 42,68 m² sofort frei ab",
-      "source": "https://www.degewo.de/immosuche",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.gesobau.de/mieten/wohnungssuche/detailseite/wilhelmsruher-damm-10-00920-00001-1003-a43cf154-556a-4207-be7e-76a03ef2f875/",
-      "provider": "gesobau",
-      "source_text": "Wohnen in Gemeinschaft Seniorengerechtes Wohnen mit WBS-berechtigtem Einkommen Märkisches Viertel Wilhelmsruher Damm 148, 13439 Berlin 496,93 € 1 Zimmer 33,78 m²",
-      "source": "https://www.gesobau.de/mieten/wohnungssuche/",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.gesobau.de/mieten/wohnungssuche/detailseite/dietzgenstrasse-10-01598-00003-1057-07b25e8a-e57f-4580-bc95-3df0675ba528/",
-      "provider": "gesobau",
-      "source_text": "Platz für dich & dein Leben -- willkommen im neuen Zuhause Niederschönhausen Dietzgenstraße 80, 13156 Berlin 971,58 € 1 Zimmer 42,91 m²",
-      "source": "https://www.gesobau.de/mieten/wohnungssuche/",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.gesobau.de/mieten/wohnungssuche/detailseite/johann-georg-strasse-10-00207-00001-1013-157c7d87-038b-42a6-a766-6975142951b4/",
-      "provider": "gesobau",
-      "source_text": "Smart wohnen -- kompakt, zentral, dein Stil Wilmersdorf Johann-Georg-Straße 9 A, 10709 Berlin 1.326,12 € 1 Zimmer 59,67 m²",
-      "source": "https://www.gesobau.de/mieten/wohnungssuche/",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.gesobau.de/mieten/wohnungssuche/detailseite/hellersdorfer-strasse-10-03209-00002-1027-9620d72c-00c0-440f-b9ab-4c3bb29c2951/",
-      "provider": "gesobau",
-      "source_text": "WBS 220 WBS Mehr Platz für das Leben zu zweit mit WBS 220 Hellersdorf Hellersdorfer Straße 91B, 12619 Berlin 801,08 € 2 Zimmer 51,73 m²",
-      "source": "https://www.gesobau.de/mieten/wohnungssuche/",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.gesobau.de/mieten/wohnungssuche/detailseite/wilhelmsruher-damm-10-00920-00001-1414-c038a95f-d8c5-4310-94a5-052db5b1e43d/",
-      "provider": "gesobau",
-      "source_text": "Wohnen in Gemeinschaft Sicher und seniorengerecht – Wohnen mit Komfort Märkisches Viertel Wilhelmsruher Damm 148, 13439 Berlin 496,93 € 1 Zimmer 33,78 m²",
-      "source": "https://www.gesobau.de/mieten/wohnungssuche/",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.gesobau.de/mieten/wohnungssuche/detailseite/harzburger-strasse-10-03052-00018-1320-214d1669-fcb8-4bc1-8065-086902787695/",
-      "provider": "gesobau",
-      "source_text": "Zweisamkeit in Top-Lage – jetzt einziehen & wohlfühlen Pankow Harzburger Straße 1, 13187 Berlin 1.288,75 € 2 Zimmer 55,38 m²",
-      "source": "https://www.gesobau.de/mieten/wohnungssuche/",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.gesobau.de/mieten/wohnungssuche/detailseite/gruentaler-strasse-10-00173-00002-1029-bbaa472c-9a43-4746-9a39-6801f88defff/",
-      "provider": "gesobau",
-      "source_text": "Geräumige 2 Zimmer im freifinanzierten Neubau in Berlin-Wedding Gesundbrunnen Grüntaler Straße 50B, 13359 Berlin 1.478,09 € 2 Zimmer 57,98 m²",
-      "source": "https://www.gesobau.de/mieten/wohnungssuche/",
       "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
     },
     {
@@ -475,13 +594,6 @@
       "provider": "berlinovo",
       "source_text": "{\"type\":\"Point\",\"coordinates\":[13.59151,52.54793]} Etagenwohnung 0 1 Zimmer Wohnung sucht neuen Mieter Ludwigsfelder Str. 20 12629 Berlin Deutschland Warmmiete 437,36 € Zimmer 1,0 Etage 1",
       "source": "https://www.berlinovo.de/de/wohnungen/suche",
-      "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
-    },
-    {
-      "url": "https://www.stadtundland.de/wohnungssuche/1050%2F8129%2F00035",
-      "provider": "stadtundland",
-      "source_text": "Jenaer Straße 54, 12627 Berlin 1 Zimmer 36,37 m² Quadratmeter – Seniorenwohnung mit Duschbad und schickem Einbauschrank im Flur! . Element 3 von 10 Kaltmiete 340,79 € Nebenkosten 79 € Heizkosten 48 € Gesamtmiete 467,79 € Weitere Informationen zur Immobilie: 1 Zimmer 36,37 m² – Seniorenwohnung mit Duschbad und schickem Einbauschrank im Flur!",
-      "source": "https://stadtundland.de/wohnungssuche",
       "source_snapshot_utc": "2026-11-29T22:46:53.097254+00:00"
     },
     {
@@ -588,83 +700,6 @@
       "source_text": "Nachmieter ab sofort gesucht - tolle Aussicht von oben Alle Details Adresse: Marzahner Promenade 12, 12679, Marzahn-Hellersdorf Zimmeranzahl: 1,0 Wohnfläche: 34,08 m² Kaltmiete: 301,03 € Nebenkosten: 73,95 € Gesamtmiete: 424,39 € Bezugsfertig ab: 01.02.2027 Eingestellt am: 19.11.2026 WBS: nicht erforderlich Etage: 18 von (insg. 19) Badezimmer: 1 Baujahr: 1982 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: 98,00 kWh/(a m²) Energieausweis: Verbrauchsausweis Badewanne Aufzug Eine Wohnung der",
       "source": "https://www.inberlinwohnen.de/wohnungsfinder",
       "source_snapshot_utc": "2026-11-19T23:09:41.210365+00:00"
-    },
-    {
-      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01608-0501-0275",
-      "provider": "gewobag",
-      "source_text": "Singleapartment am Jakob-Kaiser-Platz Alle Details Adresse: Heckerdamm 233, 13627, Charlottenburg-Wilmersdorf Zimmeranzahl: 1,0 Wohnfläche: 38,09 m² Kaltmiete: 342,32 € Nebenkosten: 100,00 € Gesamtmiete: 496,32 € Bezugsfertig ab: 01.12.2026 Eingestellt am: 19.11.2026 WBS: nicht erforderlich Etage: 2 von (insg. 8) Badezimmer: 1 Baujahr: 1963 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: 118,20 kWh/(a m²) Energieausweis: Verbrauchsausweis Balkon / Loggia / Terrasse Aufzug Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-19T15:53:13.995178+00:00"
-    },
-    {
-      "url": "https://www.degewo.de/de/properties/W1300-63818-0021-0404.html",
-      "provider": "degewo",
-      "source_text": "Single-Wohnung Alle Details Adresse: Müggelschlößchenweg 36, 12559, Treptow-Köpenick Zimmeranzahl: 1,0 Wohnfläche: 29,40 m² Kaltmiete: 261,31 € Nebenkosten: 64,38 € Gesamtmiete: 366,55 € Bezugsfertig ab: 18.11.2026 Eingestellt am: 17.11.2026 WBS: nicht erforderlich Etage: 4 von (insg. 21) Badezimmer: 1 Baujahr: 1982 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: 75,00 kWh/(a m²) Energieausweis: Verbrauchsausweis Badewanne Aufzug Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-19T15:53:13.995178+00:00"
-    },
-    {
-      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00187-0101-0011",
-      "provider": "gewobag",
-      "source_text": "WBS 100 oder 140 erforderlich… Alle Details Adresse: Einsteinstraße 16A, 10409, Pankow Zimmeranzahl: 1,0 Wohnfläche: 29,40 m² Kaltmiete: 283,29 € Nebenkosten: 69,00 € Gesamtmiete: 405,29 € Bezugsfertig ab: 01.11.2026 Eingestellt am: 18.11.2026 WBS: erforderlich Etage: 2 von (insg. 10) Badezimmer: 1 Baujahr: 1977 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: 86,80 kWh/(a m²) Energieausweis: Verbrauchsausweis Aufzug Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-18T23:02:37.678295+00:00"
-    },
-    {
-      "url": "https://www.degewo.de/de/properties/W1500-00807-0091-0703.html",
-      "provider": "degewo",
-      "source_text": "Singles hergeschaut Alle Details Adresse: Dannenwalder Weg 142, 13439, Reinickendorf Zimmeranzahl: 1,0 Wohnfläche: 36,88 m² Kaltmiete: 394,72 € Nebenkosten: 77,44 € Gesamtmiete: 514,57 € Bezugsfertig ab: 18.11.2026 Eingestellt am: 17.11.2026 WBS: nicht erforderlich Etage: 7 von (insg. 8) Badezimmer: 1 Baujahr: 1967 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: 76,00 kWh/(a m²) Energieausweis: Verbrauchsausweis Balkon / Loggia / Terrasse Badewanne Aufzug Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-18T23:02:37.678295+00:00"
-    },
-    {
-      "url": "https://www.degewo.de/de/properties/W1150-21705-0053-0605.html",
-      "provider": "degewo",
-      "source_text": "Studierende aufgepasst- Nachmieter zum 01.12.2026 gesucht Alle Details Adresse: Steglitzer Damm 60, 12169, Steglitz-Zehlendorf Zimmeranzahl: 1,0 Wohnfläche: 30,25 m² Kaltmiete: 220,83 € Nebenkosten: 78,04 € Gesamtmiete: 348,17 € Bezugsfertig ab: 01.12.2026 Eingestellt am: 18.11.2026 WBS: nicht erforderlich Etage: 6 von (insg. 6) Badezimmer: 1 Baujahr: 2020 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Dusche Aufzug Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-18T18:44:00.368779+00:00"
-    },
-    {
-      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-74802-0101-0013",
-      "provider": "gewobag",
-      "source_text": "Singleapartment mit neuem Fußbodenbelag! Alle Details Adresse: Reclamweg 2, 13593, Spandau Zimmeranzahl: 1,0 Wohnfläche: 40,86 m² Kaltmiete: 353,44 € Nebenkosten: 117,00 € Gesamtmiete: 470,44 € Bezugsfertig ab: 01.11.2026 Eingestellt am: 18.11.2026 WBS: erforderlich Etage: 5 von (insg. 13) Badezimmer: 1 Baujahr: 1975 Heizung: unbekannt Hauptenergieträger: unbekannt Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Aufzug Barrierefrei Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-18T15:47:50.507962+00:00"
-    },
-    {
-      "url": "https://www.degewo.de/de/properties/W1300-41401-0015-8122.html",
-      "provider": "degewo",
-      "source_text": "Nachmieter gesucht Alle Details Adresse: Mandrellaplatz 9, 12555, Treptow-Köpenick Zimmeranzahl: 1,0 Wohnfläche: 28,28 m² Kaltmiete: 331,30 € Nebenkosten: 46,37 € Gesamtmiete: 424,33 € Bezugsfertig ab: 01.09.2027 Eingestellt am: 16.11.2026 WBS: nicht erforderlich Etage: 2 von (insg. 4) Badezimmer: 1 Baujahr: 1910 Heizung: Gasheizung Hauptenergieträger: unbekannt Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Badewanne Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-17T00:18:46.058017+00:00"
-    },
-    {
-      "url": "https://www.degewo.de/de/properties/W1400-40589-0460-0705.html",
-      "provider": "degewo",
-      "source_text": "Nachmieter ab sofort gesucht Alle Details Adresse: Marzahner Promenade 14, 12679, Marzahn-Hellersdorf Zimmeranzahl: 1,0 Wohnfläche: 34,08 m² Kaltmiete: 291,65 € Nebenkosten: 72,93 € Gesamtmiete: 408,54 € Bezugsfertig ab: 01.01.2027 Eingestellt am: 16.11.2026 WBS: nicht erforderlich Etage: 7 von (insg. 19) Badezimmer: 1 Baujahr: 1985 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: 89,00 kWh/(a m²) Energieausweis: Verbrauchsausweis Badewanne Aufzug Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-17T00:18:46.058017+00:00"
-    },
-    {
-      "url": "https://stadtundland.de/wohnungssuche/1001%2F0115%2F00189",
-      "provider": "stadtundland",
-      "source_text": "Handwerkerwohnung - Oderstr. 43, 1.G LI Alle Details Adresse: Oderstraße 43, 12049, Neukölln Zimmeranzahl: 2,0 Wohnfläche: 41,17 m² Kaltmiete: 318,37 € Nebenkosten: 117,00 € Gesamtmiete: 498,37 € Bezugsfertig ab: 11.11.2026 Eingestellt am: 11.11.2026 WBS: nicht erforderlich Etage: 1 von (insg. 4) Badezimmer: unbekannt Baujahr: 1953 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: 102,00 kWh/(a m²) Energieausweis: Verbrauchsausweis Badewanne Keller Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-17T00:18:46.058017+00:00"
-    },
-    {
-      "url": "https://stadtundland.de/wohnungssuche/1001%2F0206%2F00037",
-      "provider": "stadtundland",
-      "source_text": "Ab 63 Jahren ! *schöne 1-Zimmerwohnung* Alle Details Adresse: Lichtenrader Damm 216, 12305, Tempelhof-Schöneberg Zimmeranzahl: 1,0 Wohnfläche: 29,59 m² Kaltmiete: 327,56 € Nebenkosten: 94,00 € Gesamtmiete: 452,56 € Bezugsfertig ab: 23.07.2026 Eingestellt am: 08.11.2026 WBS: nicht erforderlich Etage: 5 von (insg. 8) Badezimmer: unbekannt Baujahr: 1968 Heizung: ZentralheizungGasheizung Hauptenergieträger: unbekannt Energieverbrauchskennwert: 108,70 kWh/(a m²) Energieausweis: Verbrauchsausweis Balkon / Loggia / Terrasse Dusche Aufzug Keller Seniorenwohnung Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-17T00:18:46.058017+00:00"
-    },
-    {
-      "url": "https://www.degewo.de/de/properties/W1100-02532-0009-0201.html",
-      "provider": "degewo",
-      "source_text": "Schöne 1-Zimmer-Wohnung im Neubau - nur mit WBS mit besonderem Wohnbedarf! Alle Details Adresse: Clara-Müller-Jahnke-Straße 24A, 12589, Treptow-Köpenick Zimmeranzahl: 1,0 Wohnfläche: 40,35 m² Kaltmiete: 270,35 € Nebenkosten: 79,08 € Gesamtmiete: 459,18 € Bezugsfertig ab: 01.01.2027 Eingestellt am: 13.11.2026 WBS: erforderlich Etage: 2 von (insg. 2) Badezimmer: 1 Baujahr: 2024 Heizung: Fernwärme Hauptenergieträger: unbekannt Energieverbrauchskennwert: unbekannt kWh/(a m²) Energieausweis: Bedarfsausweis Balkon / Loggia / Terrasse Dusche Eine Wohnung der",
-      "source": "https://www.inberlinwohnen.de/wohnungsfinder",
-      "source_snapshot_utc": "2026-11-15T21:09:43.110255+00:00"
     }
   ]
 }
