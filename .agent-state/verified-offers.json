@@ -9,6 +9,16 @@
     "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00187-0101-0011/",
     "warm_rent_eur": "405.29"
   },
+  "https://gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00281-0101-0036": {
+    "address": "Einsteinstr. 4A, 10409 Berlin",
+    "available_from": "01.01.2027",
+    "first_verified_utc": "2026-12-04T18:40:18.564405+00:00",
+    "last_verified_utc": "2026-12-04T18:40:18.564405+00:00",
+    "provider": "gewobag",
+    "rooms": "1",
+    "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00281-0101-0036/",
+    "warm_rent_eur": "546.50"
+  },
   "https://gewobag.de/fuer-mietinteressentinnen/mietangebote/6027-32595-0102-0094": {
     "address": "Landsberger Allee 341, 13055 Berlin",
     "available_from": "01.11.2026",
