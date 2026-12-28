@@ -41,5 +41,13 @@
     "confirmed_at_utc": "2026-11-04T18:50:21.955Z",
     "evidence_source": "user_supplied_provider_reply",
     "status": "submitted_confirmed"
+  },
+  "fc2976186900ee3bf3de56c8c20a0620d60e98037b8a60017bac1e00bd57f0c7": {
+    "adapter_version": "wbm_browser_v1",
+    "alias_keys": [
+      "d0f2063789adeca52ad44187dff41db06f2c61e93e7b1381996b85a678de0ea4"
+    ],
+    "at_utc": "2026-12-28T16:32:26.537564+00:00",
+    "status": "submission_pending"
   }
 }
