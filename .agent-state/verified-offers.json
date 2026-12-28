@@ -58,5 +58,15 @@
     "rooms": "1",
     "url": "https://www.stadtundland.de/wohnungssuche/1050%2F8138%2F00002",
     "warm_rent_eur": "397.46"
+  },
+  "https://wbm.de/wohnungen-berlin/angebote/details/1-zimmer-wohnung-in-mitte-fuer-azubis-studenten-wbs-100-140": {
+    "address": "Sperlingsgasse 1, 10178 Berlin",
+    "available_from": "sofort",
+    "first_verified_utc": "2026-12-28T16:32:25.730949+00:00",
+    "last_verified_utc": "2026-12-28T16:32:25.730949+00:00",
+    "provider": "wbm",
+    "rooms": "1",
+    "url": "https://www.wbm.de/wohnungen-berlin/angebote/details/1-zimmer-wohnung-in-mitte-fuer-azubis-studenten-wbs-100-140",
+    "warm_rent_eur": "459.30"
   }
 }
